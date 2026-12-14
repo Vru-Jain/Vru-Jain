@@ -20,7 +20,7 @@
 
 ## About
 
-I'm an AI engineer and quant developer in Mumbai, working as a software developer at Martech Systems.
+I'm an AI engineer and quant developer in Mumbai, working as a AI/ML Engineer at Martech Systems.
 
 On the AI side, I build document pipelines where a deterministic engine does the work and a self-hosted LLM handles only what the rules can't. [Parsel](https://github.com/Vru-Jain/parsel) is the public example: it turns spare-parts tables in ship manuals into structured Excel, and calls a local Ollama model only for layouts it has never seen.
 

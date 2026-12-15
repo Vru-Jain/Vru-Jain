@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner-ai-quant.png" width="100%" alt="Vrushabh Jain, AI Engineer and Quant Developer" />
+  <img src="banner-2026-12.png" width="100%" alt="Vrushabh Jain, Mumbai. AI Engineer and Quant Developer. injection-resistant-agent: attack success 22% to 9%. lean-audit: audits AI-written Lean proofs, no LLM. orderbook-engine: C++17 price-time matching, about 3.5M orders per second. CGPO-Project: GNN and A2C portfolio agent, trained on GPU." />
 </div>
 
 <p align="center">
@@ -20,13 +20,32 @@
 
 ## About
 
-I'm an AI engineer and quant developer in Mumbai, working as a AI/ML Engineer at Martech Systems.
+I'm an AI engineer and quant developer in Mumbai, working as an AI/ML Engineer at Martech Systems.
 
-On the AI side, I build document pipelines where a deterministic engine does the work and a self-hosted LLM handles only what the rules can't. [Parsel](https://github.com/Vru-Jain/parsel) is the public example: it turns spare-parts tables in ship manuals into structured Excel, and calls a local Ollama model only for layouts it has never seen.
+On the AI side, I build systems a person can check. [injection-resistant-agent](https://github.com/Vru-Jain/injection-resistant-agent) trains a small tool-using model to ignore instructions hidden in the emails and files it reads, and [lean-audit](https://github.com/Vru-Jain/lean-audit) tells mathematicians what an AI-written Lean proof actually proves and what is left to read. At work I build document pipelines where a deterministic engine does the work and a self-hosted LLM handles only what the rules can't. [Parsel](https://github.com/Vru-Jain/parsel) is the public example: it turns spare-parts tables in ship manuals into structured Excel, and calls a local Ollama model only for layouts it has never seen.
 
 On the quant side, I build the infrastructure under trading: a C++17 matching engine, an options pricing library, an event-driven backtester, and a live order book feed. The two meet in **CGPO**, where a graph neural network and a reinforcement-learning agent decide portfolio weights.
 
 Each repo backs its main claim with a test. The backtester proves it can't see the next bar, and the pricing library computes its Greeks three independent ways and checks that they agree.
+
+---
+
+## AI Safety & Verification
+
+| Project | What it shows |
+|---|---|
+| [injection-resistant-agent](https://github.com/Vru-Jain/injection-resistant-agent) | Trains a 3.35B tool-using model to ignore instructions planted in tool results: attack success 22% to 9%, and 25% to 8% on attack types held out of training. The README reports what failed too. Lexsi Labs AI Safety and Alignment Hackathon, Nov 2026 |
+| [lean-audit](https://github.com/Vru-Jain/lean-audit) | Audits compiled Lean 4 proofs against their paper and writes one report for the mathematicians who must check it. Built for Anthropic's AI-written VP ≠ VNP formalization. No language model |
+
+## Open Source
+
+Merged into [REANA](https://github.com/reanahub), CERN's reproducible analysis platform:
+
+| Pull request | What it does |
+|---|---|
+| [reana-server#819](https://github.com/reanahub/reana-server/pull/819) | Caps the size of workflow-creation requests |
+| [reana-client#794](https://github.com/reanahub/reana-client/pull/794) | Refreshes the access token when its saved expiry is invalid |
+| [reana-commons#601](https://github.com/reanahub/reana-commons/pull/601) | Keeps the API spec in step with the server |
 
 ---
 
@@ -120,5 +139,5 @@ Beyond CGPO, these prove out the engineering side of quant work — a matching e
 ---
 
 <p align="center">
-  <sub>Open to full-time quantitative developer and quantitative research roles, and open-source collaboration on financial tools.</sub>
+  <sub>Open to AI engineering, AI safety and quantitative developer roles, and to open-source collaboration.</sub>
 </p>

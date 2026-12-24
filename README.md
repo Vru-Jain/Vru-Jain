@@ -85,12 +85,12 @@ Beyond CGPO, these prove out the engineering side of quant work — a matching e
 <!-- START MARKET_DATA -->
 | Index | Price | Change |
 |---|---:|---:|
-| S&P 500 | 7,378.44 | &#9650; +0.82% |
-| NASDAQ | 25,028.96 | &#9650; +1.14% |
-| Nifty 50 | 25,280.40 | &#9660; -0.96% |
-| Gold | 3,651.40 | &#9650; +0.91% |
+| S&P 500 | 7,430.93 | &#9650; +0.71% |
+| NASDAQ | 25,187.15 | &#9650; +0.63% |
+| Nifty 50 | 25,526.00 | &#9650; +0.24% |
+| Gold | 3,646.70 | &#9650; +0.78% |
 
-<sub>Last updated: 2026-12-24 13:07 UTC</sub>
+<sub>Last updated: 2026-12-24 22:26 UTC</sub>
 <!-- END MARKET_DATA -->
 
 ---
